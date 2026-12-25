@@ -4,7 +4,7 @@
 
 ---
 
-ジョバンニが学校の門を出るとき、同じ組の七、八人は家へ帰らずカムパネルラをまん中にして<ruby>校庭<rt>こうてい</rt></ruby>の<ruby>隅<rt>すみ</rt></ruby>の<ruby>桜<rt>さくら</rt></ruby>の木のところに<ruby>集<rt>あつ</rt></ruby>まっていました。それはこんやの<ruby>星祭<rt>ほしまつ</rt></ruby>りに青いあかりを<u>こしらえて</u>[^1]川へ<ruby>流<rt>なが</rt></ruby>す<u><ruby>烏瓜<rt>からすうり</rt></ruby></u>[^2]を<ruby>取<rt>と</rt></ruby>りに行く<ruby>相談<rt>そうだん</rt></ruby>らしかったのです。
+ジョバンニが学校の門を出るとき、同じ組の七、八人は家へ帰らずカムパネルラをまん中にして<ruby>校庭<rt>こうてい</rt></ruby>の<ruby>隅<rt>すみ</rt></ruby>の<ruby>桜<rt>さくら</rt></ruby>の木のところに<ruby>集<rt>あつ</rt></ruby>まっていました。それはこんやの<ruby>星祭<rt>ほしまつ</rt></ruby>りに青いあかりを<ins>こしらえて</ins>[^1]川へ<ruby>流<rt>なが</rt></ruby>す<ins><ruby>烏瓜<rt>からすうり</rt></ruby></ins>[^2]を<ruby>取<rt>と</rt></ruby>りに行く<ruby>相談<rt>そうだん</rt></ruby>らしかったのです。
 
 <details>
 <summary>해석</summary>
