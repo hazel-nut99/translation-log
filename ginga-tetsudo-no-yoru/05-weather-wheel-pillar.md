@@ -1,6 +1,6 @@
 # 五　<ruby>天気輪<rt>てんきりん</rt></ruby>の<ruby>柱<rt>はしら</rt></ruby>
 
-[[04-night-of-the-centaur-festival|← 이전 장]] | [[00-contents|목차]] | [[06-galactic-station|다음 장 →]]
+[← 이전 장](./04-night-of-the-centaur-festival.md) | [목차](./00-contents.md) | [다음 장 →](./06-galactic-station.md)
 
 ---
 
@@ -15,4 +15,4 @@
 
 ---
 
-[[04-night-of-the-centaur-festival|← 이전 장]] | [[00-contents|목차]] | [[06-galactic-station|다음 장 →]]
+[← 이전 장](./04-night-of-the-centaur-festival.md) | [목차](./00-contents.md) | [다음 장 →](./06-galactic-station.md)

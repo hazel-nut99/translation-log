@@ -4,15 +4,15 @@
 
 ## 目次
 
-- [[01-afternoon-class|一　午後の授業]]
-- [[02-printing-house|二　活版所]]
-- [[03-home|三　家]]
-- [[04-night-of-the-centaur-festival|四　ケンタウル祭の夜]]
-- [[05-weather-wheel-pillar|五　天気輪の柱]]
-- [[06-galactic-station|六　銀河ステーション]]
-- [[07-northern-cross-and-pliocene-coast|七　北十字と海岸]]
-- [[08-bird-catcher|八　鳥を捕る人]]
-- [[09-giovannis-ticket|九　ジョバンニの切符]]
+- [一　午後の授業](./01-afternoon-class.md)
+- [二　活版所](./02-printing-house.md)
+- [三　家](./03-home.md)
+- [四　ケンタウル祭の夜](./04-night-of-the-centaur-festival.md)
+- [五　天気輪の柱](./05-weather-wheel-pillar.md)
+- [六　銀河ステーション](./06-galactic-station.md)
+- [七　北十字と海岸](./07-northern-cross-and-pliocene-coast.md)
+- [八　鳥を捕る人](./08-bird-catcher.md)
+- [九　ジョバンニの切符](./09-giovannis-ticket.md)
 
 ---
 

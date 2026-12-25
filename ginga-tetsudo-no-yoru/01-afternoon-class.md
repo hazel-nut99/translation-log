@@ -1,6 +1,6 @@
 # 一、午後の授業
 
-[[00-contents|목차]] | [[02-printing-house|다음 장 →]]
+[목차](./00-contents.md) | [다음 장 →](./02-printing-house.md)
 
 ---
 
@@ -62,6 +62,6 @@
 
 ---
 
-[[00-contents|목차]] | [[02-printing-house|다음 장 →]]
+[목차](./00-contents.md) | [다음 장 →](./02-printing-house.md)
 
 [^1]: 

@@ -1,6 +1,6 @@
 # 九　ジョバンニの<ruby>切符<rt>きっぷ</rt></ruby>
 
-[[08-bird-catcher|← 이전 장]] | [[00-contents|목차]]
+[← 이전 장](./08-bird-catcher.md) | [목차](./00-contents.md)
 
 ---
 
@@ -311,4 +311,4 @@
 
 ---
 
-[[08-bird-catcher|← 이전 장]] | [[00-contents|목차]]
+[← 이전 장](./08-bird-catcher.md) | [목차](./00-contents.md)

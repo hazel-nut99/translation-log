@@ -1,6 +1,6 @@
 # 七　<ruby>北十字<rt>きたじゅうじ</rt></ruby>とプリオシン<ruby>海岸<rt>かいがん</rt></ruby>
 
-[[06-galactic-station|← 이전 장]] | [[00-contents|목차]] | [[08-bird-catcher|다음 장 →]]
+[← 이전 장](./06-galactic-station.md) | [목차](./00-contents.md) | [다음 장 →](./08-bird-catcher.md)
 
 ---
 
@@ -54,4 +54,4 @@
 
 ---
 
-[[06-galactic-station|← 이전 장]] | [[00-contents|목차]] | [[08-bird-catcher|다음 장 →]]
+[← 이전 장](./06-galactic-station.md) | [목차](./00-contents.md) | [다음 장 →](./08-bird-catcher.md)

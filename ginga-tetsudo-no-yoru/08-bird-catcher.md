@@ -1,6 +1,6 @@
 # 八　鳥を<ruby>捕<rt>と</rt></ruby>る人
 
-[[07-northern-cross-and-pliocene-coast|← 이전 장]] | [[00-contents|목차]] | [[09-giovannis-ticket|다음 장 →]]
+[← 이전 장](./07-northern-cross-and-pliocene-coast.md) | [목차](./00-contents.md) | [다음 장 →](./09-giovannis-ticket.md)
 
 ---
 
@@ -59,4 +59,4 @@
 
 ---
 
-[[07-northern-cross-and-pliocene-coast|← 이전 장]] | [[00-contents|목차]] | [[09-giovannis-ticket|다음 장 →]]
+[← 이전 장](./07-northern-cross-and-pliocene-coast.md) | [목차](./00-contents.md) | [다음 장 →](./09-giovannis-ticket.md)

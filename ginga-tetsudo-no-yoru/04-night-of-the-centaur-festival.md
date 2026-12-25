@@ -1,6 +1,6 @@
 # 四　ケンタウル<ruby>祭<rt>さい</rt></ruby>の夜
 
-[[03-home|← 이전 장]] | [[00-contents|목차]] | [[05-weather-wheel-pillar|다음 장 →]]
+[← 이전 장](./03-home.md) | [목차](./00-contents.md) | [다음 장 →](./05-weather-wheel-pillar.md)
 
 ---
 
@@ -37,4 +37,4 @@
 
 ---
 
-[[03-home|← 이전 장]] | [[00-contents|목차]] | [[05-weather-wheel-pillar|다음 장 →]]
+[← 이전 장](./03-home.md) | [목차](./00-contents.md) | [다음 장 →](./05-weather-wheel-pillar.md)

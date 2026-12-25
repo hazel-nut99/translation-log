@@ -1,6 +1,6 @@
 # 三　家
 
-[[02-printing-house|← 이전 장]] | [[00-contents|목차]] | [[04-night-of-the-centaur-festival|다음 장 →]]
+[← 이전 장](./02-printing-house.md) | [목차](./00-contents.md) | [다음 장 →](./04-night-of-the-centaur-festival.md)
 
 ---
 
@@ -45,4 +45,4 @@
 
 ---
 
-[[02-printing-house|← 이전 장]] | [[00-contents|목차]] | [[04-night-of-the-centaur-festival|다음 장 →]]
+[← 이전 장](./02-printing-house.md) | [목차](./00-contents.md) | [다음 장 →](./04-night-of-the-centaur-festival.md)

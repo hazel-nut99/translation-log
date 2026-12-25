@@ -1,6 +1,6 @@
 # 二　<ruby>活版所<rt>かっぱんじょ</rt></ruby>
 
-[[01-afternoon-class|← 이전 장]] | [[00-contents|목차]] | [[03-home|다음 장 →]]
+[← 이전 장](./01-afternoon-class.md) | [목차](./00-contents.md) | [다음 장 →](./03-home.md)
 
 ---
 
@@ -23,4 +23,4 @@
 
 ---
 
-[[01-afternoon-class|← 이전 장]] | [[00-contents|목차]] | [[03-home|다음 장 →]]
+[← 이전 장](./01-afternoon-class.md) | [목차](./00-contents.md) | [다음 장 →](./03-home.md)

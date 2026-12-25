@@ -1,6 +1,6 @@
 # 六　<ruby>銀河<rt>ぎんが</rt></ruby>ステーション
 
-[[05-weather-wheel-pillar|← 이전 장]] | [[00-contents|목차]] | [[07-northern-cross-and-pliocene-coast|다음 장 →]]
+[← 이전 장](./05-weather-wheel-pillar.md) | [목차](./00-contents.md) | [다음 장 →](./07-northern-cross-and-pliocene-coast.md)
 
 ---
 
@@ -44,4 +44,4 @@
 
 ---
 
-[[05-weather-wheel-pillar|← 이전 장]] | [[00-contents|목차]] | [[07-northern-cross-and-pliocene-coast|다음 장 →]]
+[← 이전 장](./05-weather-wheel-pillar.md) | [목차](./00-contents.md) | [다음 장 →](./07-northern-cross-and-pliocene-coast.md)
